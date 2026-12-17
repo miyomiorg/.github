@@ -4,10 +4,18 @@ Miyomi is an independent, community-maintained directory for manga, manhwa, anim
 
 **[Visit miyomi.app](https://miyomi.app)** · [Browse apps](https://miyomi.app/software) · [Explore extensions](https://miyomi.app/extensions) · [Read guides](https://miyomi.app/guides)
 
+## Follow Miyomi
+
+**News and updates:** [X](https://x.com/iiTachiyomi) · [Facebook](https://www.facebook.com/iitachiyomi) · [Telegram](https://t.me/iitachiyomi)  
+**Tutorials and community:** [YouTube](https://www.youtube.com/@iitachiyomi) · [Discord](https://discord.gg/hfYtH9hrRm)
+
 ## Help keep the directory useful
 
-Found a broken link, outdated listing, or site bug? [Open an issue](https://github.com/miyomiorg/Miyomi/issues/new/choose) and include the page URL. If something behaves differently on your device, tell us what you expected and what happened.
+Want to suggest a listing, report a broken link, or flag outdated information? [Open an issue](https://github.com/miyomiorg/Miyomi/issues/new/choose) and include the relevant URL. For bugs, tell us what you expected and what happened.
 
-The website’s source code is in [miyomiorg/Miyomi](https://github.com/miyomiorg/Miyomi).
+## Public repositories
+
+- [miyomiorg/Miyomi](https://github.com/miyomiorg/Miyomi) — source code for the Miyomi website and directory.
+- [miyomiorg/.github](https://github.com/miyomiorg/.github) — this organization profile.
 
 Miyomi links to independent projects. We don’t develop or host the third-party apps or extensions listed in the directory.
