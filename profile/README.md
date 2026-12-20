@@ -6,7 +6,7 @@ Miyomi is an independent, community-maintained directory for manga, manhwa, anim
 
 ## Follow Miyomi
 
-**News and updates:** [X](https://x.com/iiTachiyomi) · [Facebook](https://www.facebook.com/iitachiyomi) · [Telegram](https://t.me/iitachiyomi)  
+**News and updates:** [X](https://x.com/iiTachiyomi) · [Telegram](https://t.me/iitachiyomi)  
 **Tutorials and community:** [YouTube](https://www.youtube.com/@iitachiyomi) · [Discord](https://discord.gg/hfYtH9hrRm)
 
 ## Help keep the directory useful
